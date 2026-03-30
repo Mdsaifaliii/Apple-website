@@ -46,7 +46,7 @@ const Showcase = () => {
                   and up to 40 GPU cores, M4 delivers unprecedented performance
                   and efficiency for professionals and creatives alike.
                 </span>
-                . M4 powers
+                <br></br>M4 powers
               </p>
               <p>
                 It drives Apple Intelligence on iPad Pro, so you can write,

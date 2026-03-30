@@ -5,6 +5,7 @@ import StudioLights from "./three/StudioLights";
 import ModelSwitcher from "./three/ModelSwitcher";
 import { useMediaQuery } from "react-responsive";
 
+
 const ProductViewer = () => {
   const { color, scale, setColor, setScale } = useMacbookStore();
 
@@ -28,7 +29,7 @@ const ProductViewer = () => {
             <div
               onClick={() => setColor("#2e2c2e")}
               className={clsx(
-                "bg-neutral-300",
+                "bg-neutral-600",
                 color === "#2e2c2e" && "active",
               )}
             />
@@ -63,7 +64,9 @@ const ProductViewer = () => {
       >
         <StudioLights />
 
-        <ModelSwitcher scale={isMobile ? scale - 0.03 : scale} />
+        <ModelSwitcher
+          scale={isMobile ? scale - 0.03 : scale}
+        />
       </Canvas>
     </section>
   );

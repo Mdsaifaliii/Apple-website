@@ -11,7 +11,7 @@ Title: macbook pro M3 16 inch 2024
 import React, { useEffect } from "react";
 import { useGLTF } from "@react-three/drei";
 import { useTexture } from "@react-three/drei";
-import { Color } from "three";
+import { Color, SRGBColorSpace } from "three";
 import useMacbookStore from "../../store";
 import { noChangeParts } from "../../constants";
 
@@ -21,6 +21,11 @@ export default function MacbookModel16(props) {
     "/models/macbook-16-transformed.glb",
   );
   const texture = useTexture("/screen.png");
+
+  texture.colorSpace = SRGBColorSpace;
+  texture.needsUpdate = true;
+
+  
   useEffect(() => {
     scene.traverse((child) => {
       if (child.isMesh) {
