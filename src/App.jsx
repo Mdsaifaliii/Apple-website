@@ -1,24 +1,31 @@
-import React from 'react'
-import { NavBar } from './components/NavBar'
-import Hero from './components/Hero'
-import ProductViewer from './components/ProductViewer'
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { SplitText } from 'gsap/SplitText';
-import Showcase from './components/Showcase';
+import React from "react";
+import { NavBar } from "./components/NavBar";
+import Hero from "./components/Hero";
+import ProductViewer from "./components/ProductViewer";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { SplitText } from "gsap/SplitText";
+import Showcase from "./components/Showcase";
+import Performance from "./components/Performance";
+import Features from "./components/Features";
+import Highlights from "./components/Highlights";
+import Footer from "./components/Footer";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
-
 function App() {
   return (
-  <main>
-     <NavBar />
-     <Hero />
-     <ProductViewer />
-     <Showcase />
-  </main>
-  )
+    <main>
+      <NavBar />
+      <Hero />
+      <ProductViewer />
+      <Showcase />
+      <Performance />
+      <Features />
+      <Highlights />
+      <Footer />
+    </main>
+  );
 }
 
-export default App
+export default App;
